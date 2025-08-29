@@ -1,0 +1,25 @@
+
+{
+  "name": "Flask App",
+  "description": "A Flask web application",
+  "image": "heroku/python",
+  "stack": "heroku-22",
+  "keywords": ["python", "flask"],
+  "env": {
+    "PORT": {
+      "description": "Port number for the application",
+      "value": "5000"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1
+    }
+  },
+  "addons": [],
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ]
+}
